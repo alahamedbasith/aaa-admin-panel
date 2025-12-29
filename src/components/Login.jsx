@@ -12,7 +12,11 @@ const Login = ({ onLogin = () => { } }) => {
         setError('');
 
         // Demo credentials
-        if (username === 'admin' && password === '123456') {
+        // Credentials from environment variables or default
+        const adminUser = import.meta.env.VITE_ADMIN_USER || 'admin';
+        const adminPass = import.meta.env.VITE_ADMIN_PASSWORD || '123456';
+
+        if (username === adminUser && password === adminPass) {
             onLogin();
         } else {
             setError('Invalid username or password');

@@ -24,7 +24,10 @@ dist-ssr
 *.sw?
 
 # Secrets
+# Secrets
 backend/credentials.json
+.env
+.env.local
 
 # Environment
 venv/
