@@ -556,6 +556,7 @@ const StatementDetail = ({ category, onBack }) => {
                                                             border: '1px solid #cbd5e1',
                                                             borderRadius: '4px',
                                                             backgroundColor: isProtected ? '#f1f5f9' : 'white',
+                                                            color: '#1e293b',
                                                             cursor: isProtected ? 'not-allowed' : 'text'
                                                         }}
                                                     />
@@ -572,7 +573,7 @@ const StatementDetail = ({ category, onBack }) => {
                                         <textarea
                                             name={formFields.find(f => f.name.toLowerCase() === 'remarks').name}
                                             rows="3"
-                                            style={{ width: '100%', padding: '0.5rem', border: '1px solid #cbd5e1', borderRadius: '4px' }}
+                                            style={{ width: '100%', padding: '0.5rem', border: '1px solid #cbd5e1', borderRadius: '4px', backgroundColor: 'white', color: '#1e293b' }}
                                         ></textarea>
                                     </div>
                                 )}
