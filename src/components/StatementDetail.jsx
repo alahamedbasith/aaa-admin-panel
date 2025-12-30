@@ -510,7 +510,7 @@ const StatementDetail = ({ category, onBack }) => {
                                     </select>
                                 </div>
 
-                                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+                                <div className="modal-form-grid">
                                     {formFields.length === 0 ? (
                                         <div style={{ gridColumn: 'span 2', textAlign: 'center', color: '#64748b' }}>
                                             <p>Loading form fields...</p>
